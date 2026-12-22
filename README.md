@@ -12,7 +12,7 @@ Fewer searches, lower token use, and more precise context.
 [![npm](https://img.shields.io/badge/npx-graphify--setup-cb3837?logo=npm)](https://www.npmjs.com/package/graphify-setup)
 [![node](https://img.shields.io/badge/node-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 ![Cursor](https://img.shields.io/badge/Cursor-compatible-000000?logo=cursor&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-d97757?logo=claudecode&logoColor=D97757)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-000000?logo=claudecode&logoColor=D97757)
 
 <br>
 
@@ -40,20 +40,26 @@ After you confirm (or pass `--yes`), the following changes are applied:
 
 **Dependencies** — Installs [`uv`](https://docs.astral.sh/uv/) and `graphify` only if they are not already on your PATH.
 
+<br>
+
 **In the repository**
 
 - **Git:** configures `post-commit` and `post-checkout` hooks plus `tools/scripts/graphify-hook.cjs`. After each commit or branch switch, the graph updates incrementally in the background. Works alongside husky and existing hooks; it does not replace them.
 - **`.gitignore`:** adds `graphify-out/` so graph artifacts stay out of version control.
 - **Initial extraction:** creates `graphify-out/graph.json`. Large repositories may take several minutes. Use `--skip-extract` to defer this step.
 
+<br>
+
 **In the selected editor** — Adds rules so the assistant runs `graphify query` before exploring code, and grants execution permissions without manual approval:
 
 | Editor | Files |
 | --- | --- |
-| Cursor | `.cursor/rules/graphify.mdc`, `.cursor/permissions.json` |
-| Claude Code | `CLAUDE.md` (created if missing), `.claude/settings.json` |
+| ![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=white) | `.cursor/rules/graphify.mdc`, `.cursor/permissions.json` |
+| ![Claude Code](https://img.shields.io/badge/Claude%20Code-000000?logo=claudecode&logoColor=D97757) | `CLAUDE.md` (created if missing), `.claude/settings.json` |
 
 If the project has `AGENTS.md`, the same documentation is added there.
+
+<br>
 
 **`/graphify-setup` skill** — Installed in the user profile (`~/.cursor` or `~/.claude`), not in the repo. Run this same setup on other projects from the assistant.
 
@@ -66,21 +72,28 @@ If the project has `AGENTS.md`, the same documentation is added there.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
+
+<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" height="22" />
 
 **Up-to-date graph**
 
 Automatic sync on every commit and branch switch, in the background, without blocking git.
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
+
+<img src="https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=white" alt="Cursor" height="22" />
+<img src="https://img.shields.io/badge/Claude%20Code-000000?logo=claudecode&logoColor=D97757" alt="Claude Code" height="22" />
 
 **Context for the assistant**
 
 Cursor and Claude Code query the graph before exploring code, with execution permissions already configured.
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
+
+<img src="https://img.shields.io/badge/Git_hooks-F05032?logo=git&logoColor=white" alt="Git hooks" height="22" />
 
 **Non-invasive integration**
 
@@ -96,9 +109,9 @@ Respects existing hooks and configuration. Idempotent re-runs via `graphify:star
 
 ```mermaid
 flowchart LR
-  commit["Commit or branch switch"] --> graph[("Code graph")]
-  ai["Assistant"] -->|"graphify query"| graph
-  graph -->|"structured context"| ai
+  commit["Commit or branch switch"] --> kg[("Code graph")]
+  ai["Assistant"] -->|"graphify query"| kg
+  kg -->|"structured context"| ai
 ```
 
 To answer a question about the code, the assistant queries the graph:
