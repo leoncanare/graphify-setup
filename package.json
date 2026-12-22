@@ -23,6 +23,14 @@
 		"ai"
 	],
 	"license": "MIT",
+	"homepage": "https://github.com/leoncanare/graphify-setup#readme",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/leoncanare/graphify-setup.git"
+	},
+	"bugs": {
+		"url": "https://github.com/leoncanare/graphify-setup/issues"
+	},
 	"dependencies": {
 		"@clack/prompts": "^1.9.0",
 		"picocolors": "^1.1.1"
