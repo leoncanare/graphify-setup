@@ -1,0 +1,30 @@
+{
+	"name": "graphify-setup",
+	"version": "0.1.0",
+	"description": "Set up graphify in any repo: git hooks that reindex the graph on every commit and branch switch, AI rules for Cursor and/or Claude Code, and initial extraction.",
+	"type": "module",
+	"bin": {
+		"graphify-setup": "bin/graphify-setup.mjs"
+	},
+	"files": [
+		"assets",
+		"bin",
+		"templates"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"keywords": [
+		"graphify",
+		"knowledge-graph",
+		"cursor",
+		"claude-code",
+		"git-hooks",
+		"ai"
+	],
+	"license": "MIT",
+	"dependencies": {
+		"@clack/prompts": "^1.9.0",
+		"picocolors": "^1.1.1"
+	}
+}
