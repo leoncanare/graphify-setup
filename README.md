@@ -9,6 +9,10 @@
 The assistant queries the code graph instead of exhaustively searching the repository.<br>
 Fewer searches, lower token use, and more precise context.
 
+<br>
+
+Installer for **[Graphify](https://graphify.com)** — the open-source code knowledge graph ([GitHub](https://github.com/Graphify-Labs/graphify) · [docs](https://docs.graphify.com)).
+
 [![npm](https://img.shields.io/badge/npx-graphify--setup-cb3837?logo=npm)](https://www.npmjs.com/package/graphify-setup)
 [![node](https://img.shields.io/badge/node-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 ![Cursor](https://img.shields.io/badge/Cursor-compatible-000000?logo=cursor&logoColor=white)
@@ -38,7 +42,7 @@ npx graphify-setup
 
 After you confirm (or pass `--yes`), the following changes are applied:
 
-**Dependencies** — Installs [`uv`](https://docs.astral.sh/uv/) and `graphify` only if they are not already on your PATH.
+**Dependencies** — Installs [`uv`](https://docs.astral.sh/uv/) and the [Graphify CLI](https://github.com/Graphify-Labs/graphify) (`graphify`, PyPI package [`graphifyy`](https://pypi.org/project/graphifyy/)) only if they are not already on your PATH.
 
 <br>
 
@@ -107,7 +111,9 @@ Respects existing hooks and configuration. Idempotent re-runs via `graphify:star
 
 ## How it works
 
-<img src="assets/how-it-works.svg" alt="Git hooks update the code graph; the assistant runs graphify query and gets structured context" width="760">
+<p align="center">
+  <img src="assets/how-it-works.svg" alt="Git hooks update the code graph; the assistant runs graphify query and gets structured context" width="760">
+</p>
 
 To answer a question about the code, the assistant queries the graph:
 
@@ -162,5 +168,5 @@ GRAPHIFY_SKIP_HOOK=1 git commit -m "..."
 <br>
 
 <div align="center">
-<sub>MIT</sub>
+<sub>MIT · <a href="https://graphify.com">graphify.com</a> · <a href="https://github.com/Graphify-Labs/graphify">Graphify-Labs/graphify</a></sub>
 </div>

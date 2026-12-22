@@ -11,15 +11,15 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="glowPurple" x="-25%" y="-800%" width="150%" height="1800%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <filter id="glowPink" x="-25%" y="-800%" width="150%" height="1800%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="glowGreen" x="-25%" y="-800%" width="150%" height="1800%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <filter id="glowLineBlue" x="-25%" y="-800%" width="150%" height="1800%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -29,10 +29,10 @@
       <path d="M0,0 L8,4 L0,8 Z" fill="#8b949e"/>
     </marker>
     <marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-      <path d="M0,0 L8,4 L0,8 Z" fill="#d2a8ff"/>
+      <path d="M0,0 L8,4 L0,8 Z" fill="#f472b6"/>
     </marker>
     <marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-      <path d="M0,0 L8,4 L0,8 Z" fill="#7ee787"/>
+      <path d="M0,0 L8,4 L0,8 Z" fill="#00d2ff"/>
     </marker>
   </defs>
 
@@ -40,11 +40,11 @@
   <rect x="8" y="8" width="744" height="132" rx="10" fill="#161b22" stroke="#30363d"/>
 
   <!-- glowing connectors (under nodes) -->
-  <g filter="url(#glowPurple)">
-    <line x1="558" y1="58" x2="442" y2="58" stroke="#c850ff" stroke-width="2.5" stroke-linecap="round"/>
+  <g filter="url(#glowPink)">
+    <line x1="558" y1="58" x2="442" y2="58" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round"/>
   </g>
-  <g filter="url(#glowGreen)">
-    <line x1="442" y1="90" x2="558" y2="90" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round"/>
+  <g filter="url(#glowLineBlue)">
+    <line x1="442" y1="90" x2="558" y2="90" stroke="#00d2ff" stroke-width="2.5" stroke-linecap="round"/>
   </g>
   <line x1="195" y1="74" x2="248" y2="74" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
 
@@ -64,10 +64,10 @@
   <text x="652" y="88" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Cursor / Claude</text>
 
   <!-- sharp lines + arrows on top -->
-  <line x1="558" y1="58" x2="442" y2="58" stroke="#e6bdf5" stroke-width="2" marker-end="url(#b)"/>
-  <line x1="442" y1="90" x2="558" y2="90" stroke="#aff5b4" stroke-width="2" marker-end="url(#c)"/>
+  <line x1="558" y1="58" x2="442" y2="58" stroke="#f9a8d4" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="442" y1="90" x2="558" y2="90" stroke="#7dd3fc" stroke-width="2" marker-end="url(#c)"/>
 
   <!-- labels (no fill box over the glow band) -->
-  <text x="500" y="54" text-anchor="middle" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">graphify query</text>
-  <text x="500" y="106" text-anchor="middle" fill="#7ee787" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="600">structured context</text>
+  <text x="500" y="54" text-anchor="middle" fill="#f472b6" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">graphify query</text>
+  <text x="500" y="106" text-anchor="middle" fill="#00d2ff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="600">structured context</text>
 </svg>
