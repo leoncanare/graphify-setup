@@ -1,6 +1,6 @@
 ---
 name: graphify-setup
-description: Set up Graphify (https://graphify.com, https://github.com/Graphify-Labs/graphify) in the current repo with npx graphify-setup. Git hooks reindex on every commit and branch switch, AI rules for Cursor and/or Claude Code, permissions, and initial extraction. Use when the user asks to "set up graphify", "install graphify", "build the graph", or invokes "/graphify-setup".
+description: Set up graphify (code knowledge graph) in the current repo with npx graphify-setup. Git hooks reindex on every commit and branch switch, AI rules for Cursor and/or Claude Code, permissions, and initial extraction. Use when the user asks to "set up graphify", "install graphify", "build the graph", or invokes "/graphify-setup".
 ---
 
 # graphify-setup

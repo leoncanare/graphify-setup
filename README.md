@@ -6,12 +6,8 @@
 
 <br>
 
-The assistant queries the code graph instead of exhaustively searching the repository.<br>
+Sets up <a href="https://graphify.com">Graphify</a> in your repo so the assistant queries the code graph instead of exhaustively searching files.<br>
 Fewer searches, lower token use, and more precise context.
-
-<br>
-
-Installer for **[Graphify](https://graphify.com)** — the open-source code knowledge graph ([GitHub](https://github.com/Graphify-Labs/graphify) · [docs](https://docs.graphify.com)).
 
 [![npm](https://img.shields.io/badge/npx-graphify--setup-cb3837?logo=npm)](https://www.npmjs.com/package/graphify-setup)
 [![node](https://img.shields.io/badge/node-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
@@ -42,7 +38,7 @@ npx graphify-setup
 
 After you confirm (or pass `--yes`), the following changes are applied:
 
-**Dependencies** — Installs [`uv`](https://docs.astral.sh/uv/) and the [Graphify CLI](https://github.com/Graphify-Labs/graphify) (`graphify`, PyPI package [`graphifyy`](https://pypi.org/project/graphifyy/)) only if they are not already on your PATH.
+**Dependencies** — Installs [`uv`](https://docs.astral.sh/uv/) and `graphify` for you if they are not already on your PATH.
 
 <br>
 
