@@ -107,12 +107,7 @@ Respects existing hooks and configuration. Idempotent re-runs via `graphify:star
 
 ## How it works
 
-```mermaid
-flowchart LR
-  commit["Commit or branch switch"] --> kg[("Code graph")]
-  ai["Assistant"] -->|"graphify query"| kg
-  kg -->|"structured context"| ai
-```
+<img src="assets/how-it-works.svg" alt="Git hooks update the code graph; the assistant runs graphify query and gets structured context" width="760">
 
 To answer a question about the code, the assistant queries the graph:
 
